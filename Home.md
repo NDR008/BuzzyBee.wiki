@@ -18,7 +18,7 @@ The team is made of 4 strangers to each other.
 * http://www.psxdev.net/forum/viewtopic.php?f=52&t=3500&p=18217  
 * http://www.psxdev.net/forum/viewtopic.php?t=3530  
 * https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/VAG  
-
+* https://github.com/pcsx-redux/nugget/tree/main/modplayer
 
 ## Additional Sources
 * http://onorisoft.free.fr/retro.htm
