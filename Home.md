@@ -6,3 +6,9 @@ This is our BuzzyBee 32 bit Game Jam entry.
 * 2D scrolling / auto generated backgrounds
 * SFX
 * Music
+
+
+## Memos about Audio
+* http://www.psxdev.net/forum/viewtopic.php?f=52&t=3500&p=18217  
+* http://www.psxdev.net/forum/viewtopic.php?t=3530  
+* https://github.com/ABelliqueux/nolibgs_hello_worlds/wiki/VAG  
