@@ -3,8 +3,8 @@ This is our BuzzyBee 32 bit Game Jam entry.
 The team is made of 4 strangers to each other.
 
 * NDR008 (myself) : the only PSX experienced dev member (and I barely have any)
-* Chadow123_654 : first additional member to join - Pixel artist 1 of 2
-* NeonAfroSloth : second additional member to join - Pixel artist 2 of 2 and audio-wizard
+* Chadow123_654 : Pixel Artist
+* muda/nooisy : Sfx / Music composer
 * lieroes : the C/C++ programmer doing game dev at uni (hopefully can clean up my messy code and get things running better than I can)
 
 ## Objectives
