@@ -1,11 +1,10 @@
 # Welcome to the BuzzyBee wiki!
 This is our BuzzyBee 32 bit Game Jam entry.
-The team is made of 4 strangers to each other.
+The team was made of 4 strangers that quickly turned to 2.
 
 * NDR008 (myself) : the only PSX experienced dev member (and I barely have any)
 * Chadow123_654 : Pixel Artist
 * muda/nooisy : Sfx / Music composer
-* lieroes : the C/C++ programmer doing game dev at uni (hopefully can clean up my messy code and get things running better than I can)
 
 ## Objectives
 * Get a working game/demo that runs on PSX (aka PS1).
