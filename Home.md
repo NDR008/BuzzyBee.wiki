@@ -4,7 +4,8 @@ The team was made of 4 strangers that quickly turned to 2.
 
 * NDR008 (myself) : the only PSX experienced dev member (and I barely have any)
 * Chadow123_654 : Pixel Artist
-* muda/nooisy : Sfx / Music composer
+* muda/nooisy : Sfx / Music composer\
+* KEROBOY : Pixel Artist
 
 ## Objectives
 * Get a working game/demo that runs on PSX (aka PS1).
